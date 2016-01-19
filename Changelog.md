@@ -7,7 +7,7 @@
 
 ## Changelog:
 
-### v0.2.0:
+### v0.2.0-pré1:
 - réécriture complète.
 - formules repensées.
 - plus de '-100%' quand les 2 valeurs ne sont pas précisées.
